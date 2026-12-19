@@ -1,0 +1,11 @@
+{
+  "name": "gstkite",
+  "version": "0.2.0",
+  "description": "GST work for Indian businesses from the files you upload: tax invoices, ITC matching with GSTR-2B, GSTR-1, GSTR-3B and GSTR-9 drafts, GSTIN checks and due dates. GSTkite never files a return.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "gstkite": {
+      "httpUrl": "https://gstkite.com/mcp"
+    }
+  }
+}
